@@ -176,7 +176,6 @@ def build_board_interactively():
         raise ValueError("Modo no reconocido. Use 'A' o 'M'.")
 
 
-# ejemplo de uso interactivo
 if __name__ == "__main__":
     try:
         board = build_board_interactively()
