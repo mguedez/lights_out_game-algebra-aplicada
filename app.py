@@ -89,6 +89,13 @@ def apply_solution(board, solution):
 
     print("Estado final:")
     print_board(final_board)
+    
+    for row in final_board:
+        if any(cell == 1 for cell in row):
+            print("No se logró apagar todas las luces.")
+            break
+    
+    
     return final_board
 
 
